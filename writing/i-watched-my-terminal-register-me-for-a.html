@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I watched my terminal register me for a conference · Chaitanya Sharma</title><meta name="description" content="Kane CLI, agents testing agents, and what a free virtual conference taught me about the agentic shift">
+<style>
+body{margin:0;background:#fff;color:#1a1a1a;font:18px/1.65 Charter,"Bitstream Charter","Iowan Old Style","Palatino Linotype",Georgia,serif}
+main{max-width:700px;margin:0 auto;padding:48px 24px 60px}
+a{color:#1f4e8c;text-decoration:none} a:hover{text-decoration:underline}
+.back{font-size:15px}
+h1{font-size:32px;line-height:1.2;font-weight:600;margin:28px 0 8px}
+.sub{color:#5b5b5b;margin:0 0 6px}
+.meta{color:#5b5b5b;font-size:15px;border-bottom:1px solid #dcdcdc;padding-bottom:14px;margin-bottom:28px}
+h2,h3{font-size:21px;font-weight:600;margin:32px 0 8px}
+blockquote{margin:20px 0;padding-left:16px;border-left:3px solid #dcdcdc;color:#333}
+table{border-collapse:collapse;width:100%;font-size:16px} td,th{border-bottom:1px solid #dcdcdc;padding:6px 8px;text-align:left}
+</style></head><body><main>
+<a class="back" href="../index.html#writing">← Chaitanya Sharma</a>
+<article><h1>I watched my terminal register me for a conference</h1><p class="sub">Kane CLI, agents testing agents, and what a free virtual conference taught me about the agentic shift</p>
+<p class="meta">First posted on LinkedIn in August 2026, rewritten with data as of December 2026 · 4 min read</p>
+<p>One morning in 2026 I typed a single sentence into my terminal: "go reserve my seat at TestMu Conf and test the flow." Chrome opened by itself, found the registration form, filled it in and submitted it, while I sat there with my coffee doing nothing. Then it told me whether the flow passed.</p>
+<p>That was Kane CLI, a tool from TestMu AI (formerly LambdaTest), where I worked as an AI Product Manager from May to November 2026. This article is my attempt to explain what it is, what it is not, and why a registration form was a decent first test. I will keep the claims to what the company has published, and I will say where something is the company's own claim.</p>
+<h2>What Kane CLI actually is</h2>
+<p>TestMu AI announced Kane CLI on 28 to 29 April 2026 (press coverage differs by a day depending on time zone). It is a browser automation tool that you run from a terminal. You describe a test in plain English, a local browser is driven for you, progress streams to the terminal, and you get a pass or fail verdict at the end. You install it with npm or Homebrew, and the company says it is free to start.</p>
+<p>According to the launch release, it has three modes. Run it with no arguments and you get an interactive terminal interface. Add <code>--headless</code> and it runs without the UI. Add <code>--agent --headless</code> and it prints structured NDJSON (newline-delimited JSON), which is a format other programs can read line by line. That third mode is the interesting one, because the reader is not a human.</p>
+<p>The release names Claude Code, Codex CLI, Cursor and Gemini CLI as supported coding agents, and GitHub Actions, GitLab CI, Jenkins and Bitbucket Pipelines for CI. It also lists up to 50 steps per flow, export of a plain-English flow to Playwright, and a pause for human input when the page shows an OTP or a CAPTCHA. That last one is honest, I think. Nobody wants a robot that cracks CAPTCHAs on your behalf.</p>
+<h2>Why put a testing agent in the terminal</h2>
+<p>Developers and SDETs (software development engineers in test) already live in three places: the terminal, the CI pipeline and a coding assistant. Most testing tools ask you to leave all three and go to a dashboard. The idea behind Kane CLI is to meet people where they already are.</p>
+<p>The part I enjoy explaining is the loop. Your coding agent writes a feature. Then it calls another agent, Kane CLI, to go and try to break it. One AI builds, another AI judges, and an LLM sits in the judge's chair. It is a bit like a Bollywood film where the hero and the villain are played by the same actor in a double role: the plot works, but you want to check that they never share a scene without a stunt double.</p>
+<p>That joke has a serious side. If the judge is an LLM, you need to ask how often it is wrong. The company reports that Kane CLI ranks first on its own nightly "Verification Bench", which compares it against coding agents driving Playwright MCP. The company runs and scores that benchmark itself, so I would treat it as a vendor result and not as an independent review. I could not find an independent evaluation of the tool's accuracy while writing this, and I would like to see one.</p>
+<h2>About that conference</h2>
+<p>The registration form I filled in belonged to TestMu Conf 2026, which the post I wrote at the time advertised as 19 to 21 August, virtual and free. It has since happened, so here is what changed.</p>
+<p>I had written "100+ speakers and 80 sessions". The company's post-event release says the event drew more than 75,000 registrations, about 10,000 attendees from over 120 countries, 145 speakers and 96 sessions, panels and workshops. Those are the organiser's numbers, and "registrations" is not "people who showed up", as the gap between 75,000 and 10,000 makes clear. Named speakers included Luis Héctor Chávez (CTO, Replit), Thomas Dohmke (CEO, Entire), Dona Sarkar and Francesca Lazzeri from Microsoft, Rushabh Mehta from Meta, Nilesh Dalvi from Glean, and Viktoria Semaan from Databricks. A separate page says 87 sessions are available on demand, so the session count depends on what you count as a session.</p>
+<p>The sixth edition is listed for 24 to 26 August 2027.</p>
+<h2>What I would tell a sceptic</h2>
+<p>The demo is a registration form: low stakes, one page, a clear success state. Real products have login walls, flaky third-party widgets and pages that change weekly. The company's own materials do not publish a success rate on messy apps, and I will not invent one.</p>
+<p>What I will say is narrower. Typing a sentence and watching a browser do the boring part is a real change in who can write a test. It also moves the hard problem. Writing the test was never the bottleneck for most teams. Knowing whether to trust the verdict is.</p>
+<p>So yes, an AI filled in the form faster than I would have. Minus the procrastination, which it did not have.</p></article>
+<p class="back" style="margin-top:40px"><a href="../index.html#writing">← Back</a></p>
+</main></body></html>

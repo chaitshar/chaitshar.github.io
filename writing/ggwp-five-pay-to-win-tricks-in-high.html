@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GGWP: five &quot;pay-to-win&quot; tricks in high-frequency trading, and which ones are actually cheating · Chaitanya Sharma</title><meta name="description" content="A gamer&#x27;s guide to speed, spoofing and colocation, updated with what regulators and courts have decided since 2025.">
+<style>
+body{margin:0;background:#fff;color:#1a1a1a;font:18px/1.65 Charter,"Bitstream Charter","Iowan Old Style","Palatino Linotype",Georgia,serif}
+main{max-width:700px;margin:0 auto;padding:48px 24px 60px}
+a{color:#1f4e8c;text-decoration:none} a:hover{text-decoration:underline}
+.back{font-size:15px}
+h1{font-size:32px;line-height:1.2;font-weight:600;margin:28px 0 8px}
+.sub{color:#5b5b5b;margin:0 0 6px}
+.meta{color:#5b5b5b;font-size:15px;border-bottom:1px solid #dcdcdc;padding-bottom:14px;margin-bottom:28px}
+h2,h3{font-size:21px;font-weight:600;margin:32px 0 8px}
+blockquote{margin:20px 0;padding-left:16px;border-left:3px solid #dcdcdc;color:#333}
+table{border-collapse:collapse;width:100%;font-size:16px} td,th{border-bottom:1px solid #dcdcdc;padding:6px 8px;text-align:left}
+</style></head><body><main>
+<a class="back" href="../index.html#writing">← Chaitanya Sharma</a>
+<article><h1>GGWP: five &quot;pay-to-win&quot; tricks in high-frequency trading, and which ones are actually cheating</h1><p class="sub">A gamer&#x27;s guide to speed, spoofing and colocation, updated with what regulators and courts have decided since 2025.</p>
+<p class="meta">First posted on LinkedIn in May 2025, rewritten with data as of December 2026 · 6 min read</p>
+<p>Ever thrown your headset across the room in Fortnite because of bad ping? You just got 360 no-scoped by TTV_xxxNinja_69, who is clearly on 0 ping, judging by his turbo building and triple edits.</p>
+<p>That is roughly how many Wall Street traders felt in the late 2000s. Their orders kept losing the race to a handful of firms with faster connections (what gamers call ping). High-frequency traders (HFTs) are firms that trade in microseconds, millionths of a second, using algorithms.</p>
+<p>A year ago I wrote a shitpost mapping five HFT advantages to gaming cheats. Since then, courts and regulators in the US and India have ruled on some of them. The update is the more interesting part, because it shows that a few of my "cheats" are against the rules and a few are just the meta (the strategy everyone plays because it works). Nothing here is investment advice, and where a case is still open, I say so.</p>
+<h2>1. Racing ahead of your order: wall hacks, but legal</h2>
+<p>The story from Michael Lewis's 2014 book <em>Flash Boys</em>: your big buy order reaches one exchange first. An HFT sees it, races to the other exchanges, buys the shares there, and sells them to you slightly higher. Lewis argued this made the market unfair to ordinary investors.</p>
+<p>Legally, this is called latency arbitrage, and it is not the same thing as front-running. Classic front-running is a broker trading ahead of their own client's order, which is illegal. Latency arbitrage is a trader using a faster connection to react to public information. When Citadel challenged the SEC over the IEX exchange, the D.C. Circuit noted that nobody had alleged latency arbitrage was unlawful. The SEC did fine Citadel Securities $22.6 million in 2017, but for something narrower: a specific misuse of the speed advantage in how it handled certain price feeds.</p>
+<p>The market's answer was a design change, not a ban. The SEC approved IEX as a national exchange on 17 June 2016. IEX adds a 350 microsecond delay (a "speed bump") to everyone's orders, so the fastest players lose their head start. IEX started full operations on 2 September 2016. Think of it as a server that gives every player the same ping.</p>
+<h2>2. Quote stuffing: DDoS, murky</h2>
+<p>Flooding an exchange with thousands of orders a second to slow down rivals. As far as I can find, no US law names "quote stuffing" directly. Regulators treat it under general anti-manipulation rules. FINRA adopted two rules on disruptive quoting and trading in December 2016, and its Regulatory Notice 17-22 says it can act against such activity under the securities laws and its own rules. FINRA fined Trillium Capital $1 million in 2010 over strategies described as quote stuffing and manipulation, though that is from a secondary source. I could not find a case in which quote stuffing was charged by name. Academic work on quote manipulation says there is little case law. So: frowned upon, hard to prove, rarely litigated.</p>
+<h2>3. Spoofing: the Among Us impostor, now with a conviction record</h2>
+<p>Placing big orders you never intend to fill, to fake demand, then cancelling. In US futures markets it has been illegal since the Dodd-Frank Act, signed on 21 July 2010. Section 747 added it to the Commodity Exchange Act, defining it as bidding or offering with the intent to cancel before execution.</p>
+<p>Two clarifications my original post skipped:</p>
+<ul>
+<li><strong>Futures versus shares.</strong> The explicit statutory ban covers futures, swaps and similar contracts, regulated by the CFTC. For shares, there is no equivalent line in the securities laws. The SEC usually charges spoofing and layering under the general fraud and manipulation provisions (Exchange Act sections 10(b) and 9(a)(2)), and lawyers still argue about whether an unexecuted order counts as a "transaction" under 9(a)(2).</li>
+<li><strong>It sticks.</strong> The Seventh Circuit upheld the first appellate spoofing conviction (Coscia) in 2017. In August 2025 it affirmed the convictions of three former JPMorgan precious-metals traders in <em>United States v. Smith</em>, ruling that spoofing can be prosecuted as wire fraud and commodities fraud as well as under the Dodd-Frank provision. JPMorgan itself paid about $920 million in September 2020 to settle spoofing-related investigations.</li>
+</ul>
+<p>The most famous individual is Navinder Sarao, the London trader linked to the 2010 flash crash. He pleaded guilty to wire fraud and spoofing and was sentenced in January 2020 to time served plus a year of home confinement, after helping prosecutors. How much he caused the crash is still disputed.</p>
+<p>What changed in the last year: the CFTC settled a Treasury-futures spoofing case in May 2026 for a $200,000 penalty (about 50 occasions, January to September 2025), after a September 2025 settlement over 400 instances of spoofing, also $200,000. An industry briefing (FIA, April 2026) reports CFTC enforcement staff cuts in 2025 and a tilt toward guidance over cases, while the enforcement director has still named spoofing a priority. Prosecutions continue, but volume looks lower than in the JPMorgan era.</p>
+<h2>4. Colocation and microwave towers: LAN vs 3G, legal, but India has a cautionary tale</h2>
+<p>Putting your servers next to the exchange's matching engine, and buying the fastest links. This is not cheating if the exchange sells the same access to everyone. Spread Networks launched a dedicated Chicago to New York fibre line in August 2010 with a round trip of about 13.3 milliseconds, and microwave links licensed in 2011 and 2012 later beat it, at around 8 to 9 milliseconds.</p>
+<p>The scandal is when the "same access" is not the same. In India, SEBI's 2019 orders in the NSE colocation case found that between 2010 and 2014 the exchange's tick-by-tick data feed let some brokers get market data earlier. OPG Securities consistently logged in first. SEBI debarred OPG and three directors for five years, and ordered NSE to disgorge roughly Rs 625 crore. In January 2023 the Securities Appellate Tribunal set aside the disgorgement against NSE and its former executives, saying there was no finding that they had made a wrongful gain, and cut NSE's penalty to Rs 100 crore.</p>
+<p>The latest chapter: NSE applied to settle in June 2025 and revised its offer in March 2026. The settlement totals Rs 1,491.21 crore (Rs 1,223.56 crore for colocation, Rs 267.65 crore for the related dark fibre matter). On 3 September 2026 the Supreme Court took note of it and disposed of SEBI's appeals. A CBI probe was running separately; I did not find its current status.</p>
+<p>India's other big case is not colocation, but it is the one everyone connects to HFT. In July 2025 SEBI issued an interim order against Jane Street, alleging manipulation of the Bank Nifty and Nifty indices, and impounded Rs 4,843 crore. Jane Street called the order fundamentally mistaken and described its trades as index arbitrage. It deposited the amount in escrow and was allowed to resume trading on 21 July 2025. The matter is still before SEBI and the tribunal as of December 2026, with no final order I could find. That is an allegation, not a finding.</p>
+<h2>5. Dark pools: invite-only scrim, mostly legal</h2>
+<p>Dark pools are private trading venues that do not show orders publicly. They are legal and regulated. The scandals were about what operators told clients. In early 2016 Barclays paid $70 million and Credit Suisse $84.3 million to the SEC and the New York Attorney General for misleading dark pool clients, including claims about how they policed predatory trading. Fine print again: not cheating by HFTs, but marketing that did not match the game.</p>
+<h2>Final scoreboard</h2>
+<table>
+<thead>
+<tr>
+<th>Move</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Latency arbitrage</td>
+<td>Legal, the debate is design (IEX speed bump)</td>
+</tr>
+<tr>
+<td>Quote stuffing</td>
+<td>Murky, treated as manipulation, rarely charged</td>
+</tr>
+<tr>
+<td>Spoofing</td>
+<td>Illegal, explicit in US futures, convictions upheld in 2025</td>
+</tr>
+<tr>
+<td>Colocation</td>
+<td>Legal if access is equal, India shows what happens if it is not</td>
+</tr>
+<tr>
+<td>Dark pool</td>
+<td>Legal, penalties for misrepresentation</td>
+</tr>
+</tbody>
+</table>
+<p>Hope this ruffled a few feathers. GGWP.</p></article>
+<p class="back" style="margin-top:40px"><a href="../index.html#writing">← Back</a></p>
+</main></body></html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chaitanya Sharma</title>
+<meta name="description" content="Chaitanya Sharma: research on verifying AI decisions, LLM evaluation, computer vision and multi-agent systems.">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--rule:#dcdcdc;--link:#1f4e8c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Charter,"Bitstream Charter","Iowan Old Style","Palatino Linotype",Georgia,serif}
+main{max-width:760px;margin:0 auto;padding:56px 24px 40px}
+a{color:var(--link);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+header{display:flex;gap:32px;align-items:flex-start;margin-bottom:8px}
+header .id{flex:1}
+h1{font-size:34px;font-weight:600;letter-spacing:-.01em;margin:0 0 4px;line-height:1.2}
+.role{color:var(--muted);margin:0 0 14px}
+.links{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15.5px}
+header img{width:150px;height:150px;border-radius:50%;object-fit:cover;flex:none}
+h2{font-size:14px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:6px;margin:40px 0 16px}
+p{margin:0 0 12px}
+ul.plain{list-style:none;margin:0;padding:0}
+.pub{margin:0 0 18px}
+.pub .t{font-weight:600}
+.pub .m{color:var(--muted)}
+.pub .note{font-size:15.5px;margin-top:4px}
+.entry{display:grid;grid-template-columns:1fr auto;column-gap:16px;margin:0 0 16px}
+.entry .when{color:var(--muted);font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.entry .what{font-weight:600}
+.entry .sub{grid-column:1/-1;font-size:15.5px;color:#333}
+.entry .sub ul{margin:4px 0 0;padding-left:18px}
+.entry .sub li{margin:2px 0}
+footer{max-width:760px;margin:0 auto;padding:24px;border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
+@media (max-width:600px){
+ main{padding-top:32px}
+ header{flex-direction:column-reverse;gap:16px}
+ header img{width:112px;height:112px}
+ h1{font-size:29px}
+ .entry{grid-template-columns:1fr}
+ .entry .when{margin-bottom:2px}
+}
+@media print{a{color:var(--ink)} header img{width:110px;height:110px}}
+ul.writing{margin:0;padding-left:18px}
+ul.writing li{margin:0 0 8px}
+ul.writing .m{color:var(--muted);font-size:15.5px}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="id">
+  <h1>Chaitanya Sharma</h1>
+  <p class="role">Independent researcher, New Delhi</p>
+  <ul class="links">
+   <li><a href="mailto:chaitanya.sharma2001@outlook.com">Email</a></li>
+   <li><a href="Chaitanya_Sharma_CV.pdf">CV (PDF)</a></li>
+   <li><a href="https://github.com/chaitshar">GitHub</a></li>
+   <li><a href="https://www.linkedin.com/in/chaitshar">LinkedIn</a></li>
+  </ul>
+ </div>
+ <img src="photo.jpg" alt="Portrait of Chaitanya Sharma">
+</header>
+
+<section aria-labelledby="about">
+ <h2 id="about">About</h2>
+ <p>I study how to verify AI decisions before they are trusted, in particular the case where none of the candidate answers, plans or estimates on offer is acceptable. My recent work borrows the logic of eyewitness lineups to test LLM judges: shown a set of candidates that are all wrong, judges pick one far more often than when they check each candidate on its own.</p>
+ <p>I was an AI Research Resident at <a href="https://lossfunk.com">Lossfunk</a>, Bengaluru, in 2026. Before that I spent three years in industry building and evaluating software and AI products, most recently as AI Product Manager at <a href="https://www.testmuai.com">TestMu AI</a>, where I designed and benchmarked the computer-vision evaluation behind SmartUI's AI Build Summary. I hold a B.Tech in Mechanical Engineering, with a Minor in Computer Engineering, from Delhi Technological University.</p>
+ <p>I am looking for graduate research positions starting in 2027.</p>
+</section>
+
+<section aria-labelledby="interests">
+ <h2 id="interests">Research interests</h2>
+ <p>Verification of AI and robot decisions; LLM evaluation and LLM judges; AI co-scientists; computer vision and robot perception; multi-agent systems; natural language processing.</p>
+</section>
+
+<section aria-labelledby="papers">
+ <h2 id="papers">Papers</h2>
+ <div class="pub">
+  <div class="t">Lineups Without a Culprit: LLM Judges Select More Readily When Candidates Are Shown Together</div>
+  <div>C. Sharma</div>
+  <div class="m">Preprint, 2026. <a href="https://github.com/chaitshar/when-no-candidate-is-correct">Code and data</a></div>
+  <div class="note">On 56 hard math problems that the judge could not solve itself, an LLM judge picked a wrong answer in 62.5% of all-wrong pools when shown the candidates together, against 30.4% when it checked each one alone. Five judges, two domains (math and scientific hypotheses); the effect varies by judge, and checking candidates one at a time first removes it at about three times the calls.</div>
+ </div>
+ <div class="pub">
+  <div class="t">Peak Repetition, a Lexical Revolution and a Convergent Chart: Sixty-Eight Years of Billboard Hot 100 Lyrics</div>
+  <div>C. Sharma</div>
+  <div class="m">Working paper, 2026.</div>
+  <div class="note">Lyrics of 28,000 Hot 100 songs, 1958 to 2026, measured on 60 song-level features and with corpus methods. Line repetition peaked in 2014 and has since fallen by about 0.6 standard deviations; vocabulary turnover is concentrated in one dominant shift around 1992; and songs have grown steadily more similar to their recent predecessors.</div>
+ </div>
+</section>
+
+<section aria-labelledby="research">
+ <h2 id="research">Research experience</h2>
+ <div class="entry">
+  <div><span class="what">AI Research Resident</span>, <a href="https://lossfunk.com">Lossfunk</a>, Bengaluru</div><div class="when">Apr 2026 to Jun 2026</div>
+  <div class="sub">Verification methods for LLM outputs and agentic workflows; began the LLM-judge lineup study above, with the analysis plan locked before data collection, and continued it independently through November 2026.</div>
+ </div>
+ <div class="entry">
+  <div><span class="what">AI Research Intern</span>, University of Cambridge and NIPGR (remote), Project <a href="https://github.com/petermr/CEVOpen">CEVOpen</a></div><div class="when">Jun 2021 to Sep 2021</div>
+  <div class="sub">Machine learning on the scientific literature, under Dr Peter Murray-Rust (Cambridge) and Dr Gitanjali Yadav (NIPGR). Mined 186 open-access full-text papers on essential oils with K-means clustering on TF-IDF and keyphrase extraction (RAKE, YAKE, pke), built a 40-term dictionary for entity extraction with spaCy, hand-labelled a 683-sentence gold standard, and trained four classifiers to retrieve acknowledgment statements.</div>
+ </div>
+ <div class="entry">
+  <div><span class="what">Research Intern</span>, Faculty of Management Studies, University of Delhi</div><div class="when">Mar 2022 to Jun 2022</div>
+  <div class="sub">Mapped the hardware stack and global supply chain behind self-driving features: LiDAR, radar, cameras, compute and ECUs.</div>
+ </div>
+</section>
+
+<section aria-labelledby="industry">
+ <h2 id="industry">Industry experience</h2>
+ <div class="entry">
+  <div><span class="what">AI Product Manager</span>, <a href="https://www.testmuai.com">TestMu AI</a> (formerly LambdaTest), Noida</div><div class="when">May 2026 to Nov 2026</div>
+  <div class="sub"><ul>
+   <li>Designed SmartUI's AI Build Summary, which sorts visual differences by change type and scores release risk.</li>
+   <li>Benchmarked SSIM, LPIPS, DISTS, OCR, DOM and element-level diffs and open-weight vision-language models on a 961-pair evaluation set with adversarial traps; the results led the team to drop OCR and change the shipped engine.</li>
+   <li>Audited the company's Model Context Protocol server for AI agents (88 tools, 358 live calls).</li>
+  </ul></div>
+ </div>
+ <div class="entry">
+  <div><span class="what">Founding Product</span>, <a href="https://poweriq.energy/">PowerIQ</a>, New Delhi</div><div class="when">Nov 2025 to Jan 2026</div>
+  <div class="sub">Deployed IoT monitoring devices across 3 cold storages and 100 cold rooms and built the sensor data pipelines.</div>
+ </div>
+ <div class="entry">
+  <div><span class="what">Associate Product Manager</span>, <a href="https://www.policybazaar.ae">Policybazaar.ae</a>, Gurugram</div><div class="when">Apr 2025 to Oct 2025</div>
+  <div class="sub">Launched an embedded loans and cards marketplace inside Bahrain's national payments app; led a team of 10 and cut loan approval time from 5 days to 4 hours.</div>
+ </div>
+ <div class="entry">
+  <div><span class="what">Senior Product Analyst</span>, <a href="https://www.sprinklr.com">Sprinklr</a>, Gurugram</div><div class="when">Jun 2023 to Apr 2025</div>
+  <div class="sub">Designed AI moderation, summarisation and case-management workflows; automated spam prevention cut manual moderation work by 99%.</div>
+ </div>
+ <div class="entry">
+  <div><span class="what">Data Science Intern</span>, <a href="https://www.policybazaar.com">Policybazaar.com</a>, Gurugram</div><div class="when">Jun 2022 to Aug 2022</div>
+  <div class="sub">Trained n-gram intent models for a customer chatbot (10% higher intent accuracy) and built spell-correction for chat queries.</div>
+ </div>
+</section>
+
+<section aria-labelledby="writing">
+ <h2 id="writing">Essays</h2>
+ <p>Essays on AI, fintech and technology policy, first posted on LinkedIn and rewritten with current data.</p>
+<!--writing:start-->
+<ul class="writing"><li><a href="https://chaitanyawrites.substack.com/p/when-none-of-the-answers-is-right">When none of the answers is right, AI judges still pick one</a> <span class="m">(Substack, 2026)</span></li><li><a href="writing/i-watched-my-terminal-register-me-for-a.html">I watched my terminal register me for a conference</a> <span class="m">(2026)</span></li><li><a href="writing/does-an-ai-need-a-body-to-understand.html">Does an AI need a body to understand anything?</a> <span class="m">(2025, updated 2026)</span></li><li><a href="writing/have-we-solved-fact-checking-a-year-later.html">Have we solved fact-checking? A year later, still no</a> <span class="m">(2025, updated 2026)</span></li><li><a href="writing/how-much-of-ai-did-psychologists-build-my.html">How much of AI did psychologists build? My guess: 25%</a> <span class="m">(2025, updated 2026)</span></li><li><a href="writing/can-we-really-get-behind-cornucopian-ai-thinking.html">Can we really get behind cornucopian AI thinking?</a> <span class="m">(2025, updated 2026)</span></li><li><a href="writing/prediction-markets-the-price-of-a-gut-feeling.html">Prediction markets: the price of a gut feeling</a> <span class="m">(2025, updated 2026)</span></li><li><a href="writing/eight-graphs-that-explain-indian-lending-in-2026.html">Eight graphs that explain Indian lending in 2026</a> <span class="m">(2025, updated 2026)</span></li><li><a href="writing/from-three-bags-of-wheat-to-upi-a.html">From three bags of wheat to UPI: a short history of paying for things</a> <span class="m">(2025, updated 2026)</span></li><li><a href="writing/innovation-risk-regulation-repeat-a-chronology-of-fintech.html">Innovation, risk, regulation, repeat: a chronology of fintech and cybersecurity</a> <span class="m">(2025, updated 2026)</span></li><li><a href="writing/quantum-computers-and-banking-the-lebron-james-problem.html">Quantum computers and banking: the LeBron James problem</a> <span class="m">(2025, updated 2026)</span></li><li><a href="writing/ggwp-five-pay-to-win-tricks-in-high.html">GGWP: five &quot;pay-to-win&quot; tricks in high-frequency trading, and which ones are actually cheating</a> <span class="m">(2025, updated 2026)</span></li><li><a href="writing/how-do-you-hold-the-fort-when-it.html">How do you hold the fort when it is people&#x27;s money? Three fintech crises, revisited</a> <span class="m">(2025, updated 2026)</span></li><li><a href="writing/rs-20-sugarcane-juice-and-india-s-deep.html">Rs 20 Sugarcane Juice and India&#x27;s Deep-Tech Gap</a> <span class="m">(2025, updated 2026)</span></li></ul>
+<!--writing:end-->
+</section>
+
+<section aria-labelledby="education">
+ <h2 id="education">Education</h2>
+ <div class="entry">
+  <div><span class="what">B.Tech, Mechanical Engineering</span>, with a Minor in Computer Engineering<br>Delhi Technological University (formerly Delhi College of Engineering)</div><div class="when">2019 to 2023</div>
+ </div>
+ <div class="entry">
+  <div><span class="what">Senior secondary (CBSE)</span>, 94.5% in Class XII<br>The Mother's International School, New Delhi</div><div class="when">2019</div>
+ </div>
+</section>
+
+<section aria-labelledby="honours">
+ <h2 id="honours">Honours</h2>
+ <ul class="plain">
+  <li>ZS Case Competition, national finalist, top 10 of 5,000+ teams (2022)</li>
+  <li>Techstars and Google for Startups, Bronze Medal, top 3 of 55 startups (2020, 2021)</li>
+  <li>RookieRockstar Award, Policybazaar.ae (2025)</li>
+  <li>National Science Olympiad: school rank 1 (2018), and several international ranks in the top 200 (2012 to 2019)</li>
+  <li>First prize, western music solo competition, The Mother's International School</li>
+  <li>UNESCO delegate (Finland), MISMUN Model United Nations (2016)</li>
+ </ul>
+</section>
+</main>
+<footer>Last updated December 2026.</footer>
+</body>
+</html>

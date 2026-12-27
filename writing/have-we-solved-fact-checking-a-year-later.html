@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Have we solved fact-checking? A year later, still no · Chaitanya Sharma</title><meta name="description" content="From ARPANET to AI hallucinations, a short history of why the raw material for AI is crowdsourced, biased and patchy">
+<style>
+body{margin:0;background:#fff;color:#1a1a1a;font:18px/1.65 Charter,"Bitstream Charter","Iowan Old Style","Palatino Linotype",Georgia,serif}
+main{max-width:700px;margin:0 auto;padding:48px 24px 60px}
+a{color:#1f4e8c;text-decoration:none} a:hover{text-decoration:underline}
+.back{font-size:15px}
+h1{font-size:32px;line-height:1.2;font-weight:600;margin:28px 0 8px}
+.sub{color:#5b5b5b;margin:0 0 6px}
+.meta{color:#5b5b5b;font-size:15px;border-bottom:1px solid #dcdcdc;padding-bottom:14px;margin-bottom:28px}
+h2,h3{font-size:21px;font-weight:600;margin:32px 0 8px}
+blockquote{margin:20px 0;padding-left:16px;border-left:3px solid #dcdcdc;color:#333}
+table{border-collapse:collapse;width:100%;font-size:16px} td,th{border-bottom:1px solid #dcdcdc;padding:6px 8px;text-align:left}
+</style></head><body><main>
+<a class="back" href="../index.html#writing">← Chaitanya Sharma</a>
+<article><h1>Have we solved fact-checking? A year later, still no</h1><p class="sub">From ARPANET to AI hallucinations, a short history of why the raw material for AI is crowdsourced, biased and patchy</p>
+<p class="meta">First posted on LinkedIn in April 2025, rewritten with data as of December 2026 · 4 min read</p>
+<p>Have we solved fact-checking in the era of user-generated content and AI hallucinations? Short answer: no. To see why, it helps to start at the beginning.</p>
+<h2>How the internet got its content</h2>
+<p>ARPANET launched in 1969 for academic and military use: sharing computing resources and, soon, messages. What grew the network afterwards were basic human drives: to learn, to connect, and to seek pleasure. Adult content drove a large share of early traffic, which is the least surprising sentence in the history of technology.</p>
+<p>In the early 1990s the web was static and dial-up slow. Gopher directories and Usenet newsgroups served technical users, which kept the average person out. Bulletin boards, message boards and chat rooms became the home of flame wars, opinion pieces and a sense of belonging. Then Mosaic, the first popular graphical browser, and Netscape brought the web to everyone else, widening access and narrowing information gaps. Social media added gamification from 2004. Once images, video, HTML and JavaScript arrived, unstructured data exploded into the dynamic web we have now.</p>
+<h2>How much data, and who can reach it</h2>
+<p>When I first wrote this, the usual figure was that the world's data would reach about 175 zettabytes by 2025. That projection came from IDC's Global DataSphere forecast, and the newer IDC numbers are bigger. A Statista chart based on IDC data put annual data creation at 393.9 zettabytes by 2028, and Statista's newer chart (November 2025) says data generation will triple between 2025 and 2029. I could not read the exact 2025 value, because Statista hides it behind a login, so I am not going to quote one.</p>
+<p>Crawlers reach only a fraction of it. The rest sits behind three kinds of wall:</p>
+<ul>
+<li><strong>Ethical:</strong> the dark web and private corporate data.</li>
+<li><strong>Legal:</strong> personal data under GDPR, and social media data.</li>
+<li><strong>Technical:</strong> unstructured IoT (internet of things) data nobody has cleaned.</li>
+</ul>
+<p>Some of it is now licensed. Reddit's enterprise API, proprietary knowledge graphs and vector corpora are examples. Paywalls split the world in two: open science like arXiv, PubMed and Project Gutenberg on one side, and paid journalism like Reuters on the other. Whoever pays gets cleaner data. Whoever cannot pay gets whatever is free, which is crowdsourced, biased and patchy.</p>
+<h2>What changed in the law</h2>
+<p>The post said the law could not keep pace. A year on, it has moved, though mostly in courtrooms and by delay.</p>
+<ul>
+<li><strong>Copyright now has a price tag.</strong> In Bartz v. Anthropic, a US federal judge gave final approval on 20 July 2026 to a $1.5 billion settlement over pirated books used to train an AI model. Reports put it at about $3,000 per eligible work, and Anthropic did not admit liability. Several authors and publishers opted out and have filed separate cases. So the question of who may train on what is being answered case by case.</li>
+<li><strong>The EU is slowing its AI Act.</strong> Parliament and Council reached a provisional deal on 7 May 2026 to push the high-risk AI rules from 2 August 2026 to 2 December 2027 (stand-alone systems) and 2 August 2028 (systems embedded in products). Sources I found differ on when formal adoption happened, so check the Official Journal if it matters to you.</li>
+<li><strong>The old Article 13.</strong> The EU copyright provision I called the "old Article 13" was the draft number of what became Article 17 of the 2019 copyright directive. The argument about platform liability for user uploads has not gone away. It just has a new name and a new defendant.</li>
+</ul>
+<p>Ghibli-style AI art, which prompted my original rant, is still a fair use question nobody has finally answered.</p>
+<h2>Did the platforms fix fact-checking?</h2>
+<p>They went the other way. In January 2025 Meta announced it would end third-party fact-checking in the US and move to a Community Notes model like X's, saying the old system flagged too much legitimate political debate.</p>
+<p>The evidence is mixed. A 2025 study in Nature Human Behaviour found that fact-check warning labels reduced belief in and sharing of false news by roughly 13% and 17% among people who distrust fact-checkers. For Community Notes, the research base is thin: one 2024 study found notes on X about COVID-19 were accurate, but critics point to notes arriving too late to slow spread. A former director of the International Fact-Checking Network argues that crowdsourcing should supplement professional checking and not replace it. I found no solid study of how the change has worked on Meta's platforms since.</p>
+<h2>Retrieval does not rescue us</h2>
+<p>Retrieval-augmented generation (RAG), where a model looks things up before answering, helps. It inherits the bias of whatever it retrieves. If the index is mostly crowdsourced and patchy, the answer is a confident summary of patchy. Guardrails and fine-tuning help at the margins and cannot add facts that were never in the data.</p>
+<h2>The target is still moving</h2>
+<p>Fact-checking is not solved. The data is bigger, the legal map has new lines on it, and the biggest social platform in the West has moved fact-checking to its users. The target is moving faster than the rules, and I do not see that changing in 2027.</p></article>
+<p class="back" style="margin-top:40px"><a href="../index.html#writing">← Back</a></p>
+</main></body></html>

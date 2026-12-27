@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum computers and banking: the LeBron James problem · Chaitanya Sharma</title><meta name="description" content="Shaquille O&#x27;Neal has guarded the paint for fifty years. Now a new player is on the court, and the clock has a date on it.">
+<style>
+body{margin:0;background:#fff;color:#1a1a1a;font:18px/1.65 Charter,"Bitstream Charter","Iowan Old Style","Palatino Linotype",Georgia,serif}
+main{max-width:700px;margin:0 auto;padding:48px 24px 60px}
+a{color:#1f4e8c;text-decoration:none} a:hover{text-decoration:underline}
+.back{font-size:15px}
+h1{font-size:32px;line-height:1.2;font-weight:600;margin:28px 0 8px}
+.sub{color:#5b5b5b;margin:0 0 6px}
+.meta{color:#5b5b5b;font-size:15px;border-bottom:1px solid #dcdcdc;padding-bottom:14px;margin-bottom:28px}
+h2,h3{font-size:21px;font-weight:600;margin:32px 0 8px}
+blockquote{margin:20px 0;padding-left:16px;border-left:3px solid #dcdcdc;color:#333}
+table{border-collapse:collapse;width:100%;font-size:16px} td,th{border-bottom:1px solid #dcdcdc;padding:6px 8px;text-align:left}
+</style></head><body><main>
+<a class="back" href="../index.html#writing">← Chaitanya Sharma</a>
+<article><h1>Quantum computers and banking: the LeBron James problem</h1><p class="sub">Shaquille O&#x27;Neal has guarded the paint for fifty years. Now a new player is on the court, and the clock has a date on it.</p>
+<p class="meta">First posted on LinkedIn in June 2025, rewritten with data as of December 2026 · 4 min read</p>
+<p>Encryption is digital trust. Think of your bank's encryption as a basketball team's defence.</p>
+<p>Since the 1970s, banks have relied on public-key cryptography, a defence that has never been beaten. Your bank's security rests on a maths puzzle that is easy to set and practically impossible to reverse. For RSA-2048, that means splitting a 617-digit number into its two prime factors. Every ordinary computer on Earth working together would need longer than human civilisation has existed. It is like having Shaquille O'Neal in the paint. Opponents do not even try.</p>
+<p>That puzzle protects your transactions, your personal data and the messages banks send each other.</p>
+<p>Enter quantum computers, the LeBron James of computing. They do not play by the same rules (mah life, mah rulez). A common myth is that they try every possible answer at once. The real trick is subtler: they use interference so wrong answers cancel out and the right one stands out. For one particular kind of puzzle, finding the hidden pattern behind a number's factors, that is devastatingly effective. The half-court buzzer-beater is Shor's algorithm. On a large enough quantum computer, it could crack that 617-digit number in hours or days instead of millennia.</p>
+<p>What this means for your money: transactions could be compromised, personal financial data could be exposed, and digital signatures, the proof that a message really came from your bank, could be forged.</p>
+<h2>What changed since I wrote this</h2>
+<p>My original post said "perhaps 10 to 20 years, nobody knows for sure". That caveat still stands, but the cost of the buzzer-beater has fallen sharply, and the defence has gone from "banks have started moving" to deadlines on a calendar.</p>
+<p><strong>The attack got cheaper on paper.</strong> In 2019 Craig Gidney and Martin Ekerå estimated about 20 million noisy qubits to factor RSA-2048 in roughly eight hours. In May 2025 Gidney published a new estimate: fewer than a million noisy qubits, in under a week (arXiv:2505.15917). The trade was fewer qubits for more time. It keeps the same assumptions as 2019, including a 0.1 percent gate error rate and a 1 microsecond surface-code cycle.</p>
+<p>In October 2026 the company Alice &amp; Bob went further: about 22,593 physical cat qubits and 3.14 days for RSA-2048, roughly 40 times fewer than Gidney's figure. Treat that one carefully. It is a company-published preprint, it assumes cat-qubit hardware that suppresses bit-flip errors, and it is a theoretical resource estimate, not a demonstrated attack. The company itself says substantial engineering challenges remain, and expects falling requirements and hardware progress to converge in the early 2030s. I could not find independent confirmation of that timeline, so read it as a company view, not a consensus.</p>
+<p>The point is the direction, not any single number. Estimates are falling, the machines are still not there, so the short end of that 10 to 20 year range deserves more attention than it did a year ago.</p>
+<p><strong>The defence got deadlines.</strong> In August 2024 NIST published its first post-quantum standards, as I wrote. In October 2026 it finalised its transition roadmap, NIST IR 8547. Quantum-vulnerable public-key cryptography is to be deprecated after 2030 and disallowed after 2035. US federal rules require sensitive federal systems to adopt quantum-resistant key establishment by 31 December 2030 and quantum-resistant digital signatures by 31 December 2031. NIST also notes that past cryptographic transitions took 10 to 20 years, which is why the 2035 date feels tight. A fifth algorithm, HQC, was selected for standardisation in March 2025. I did not find whether its draft standard is out.</p>
+<p><strong>India moved too.</strong> On 25 May 2026 the RBI set up an expert committee called Q-SAFE (Quantum Secure and Adaptive Financial Ecosystem), convened by Dr Anil Prabhakar of IIT Madras, with members from DST, SBI, NPCI, MeitY and DSCI. Its report, released around 9 December 2026, makes 21 recommendations, including that banks and financial institutions move to quantum-resistant cryptography by the end of 2029, inventory all their cryptographic assets, build crypto-agility so vulnerable algorithms can be swapped out, and secure bank-fintech connections. According to press coverage these are recommendations, not binding directions. A Deputy Governor has reportedly said quantum is not an immediate operational threat to Indian payments, but that migration will take years.</p>
+<h2>Why "later" is not good enough</h2>
+<p>Here is the part that makes the timeline a today problem. Data stolen now can be decrypted later, a pattern usually called "harvest now, decrypt later". If a loan file, KYC record or interbank message needs to stay secret for fifteen years, the clock started when it was copied. NIST says the same: data that must stay confidential for many years warrants earlier action.</p>
+<p>Switching is also slow. Every bank runs cryptography in places nobody has mapped: old payment switches, vendor software, HSMs, mobile apps, API links with fintech partners. The first job in most migrations is not choosing an algorithm. It is finding where RSA lives.</p>
+<h2>Back to the court</h2>
+<p>Shaq did not retire because LeBron arrived. A good team adds a second defender. That is what crypto-agility is: keep the old defence, add the new one, and be able to swap players without rebuilding the whole arena.</p>
+<p>So, are we ready for the quantum era? For most banks, not yet. But for the first time there are standards, dates and, in India, a committee with a deadline. That is what getting ready looks like.</p>
+<p><em>This is an explainer, not financial or security advice. Sources are listed with this draft, with the date of each figure.</em></p></article>
+<p class="back" style="margin-top:40px"><a href="../index.html#writing">← Back</a></p>
+</main></body></html>
